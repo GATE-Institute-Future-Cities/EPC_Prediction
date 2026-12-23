@@ -1,0 +1,83 @@
+Статистически териториални единици: Населени места
+---------------------------------------------------------------------------
+Съдържание: Локации на населените места с официално име и национален идентификатор на единицата (ЕКАТТЕ).
+Версията на векторните данни е v2025.1. Този файл е валиден до следваща промяна/корекция на данните.
+Последна промяна в класификацията на населените места е от [19/12/2025] - брой населени места 5256.
+
+Териториален обхват: Република България
+Файлов формат: GeoPackage (.GPKG)
+Име на ресурса: SU_BG_NSI_NM_2025_1
+Тип на пространствения обект: Точки (Points)
+Кодова таблица (encoding): UTF-8
+Координатна система: EPSG: 4326, WGS 84
+Мернa единицa: Градуси
+Източник на векторните данни: Национален статистически институт
+
+Атрибут			Описание
+-------			---------
+Identifier		Национален идентификатор на единицата от ЕКАТТЕ (Единен класификатор на административно-териториалните и териториалните единици);
+Name			Наименование на кирилица;
+NameLatin		Наименование на латиница (транслитерация);
+Type			Тип - град, село, манастир;
+TypeCode		Код на типа: 1=град, 3=село, 7=манастир;
+MunCode			Код по ЕКАТТЕ на общината;
+MunName			Име на общината;
+DistrCode		Код по ЕКАТТЕ на областта;
+DistrName		Име на областта;
+NUTS3v2024		Код по NUTS на областта, в която попада населеното място (NUTS версия 2024);
+NUTS3v2027		Код по NUTS на областта, в която попада населеното място (NUTS версия 2027);
+ReferencePeriodBegin	Референтен период - валидно от;
+ReferencePeriodEnd	Референтен период - валидно до;
+xcoord			Географска дължина, десетичен запис;
+ycoord			Географска ширина, десетичен запис;
+VersionId		Версия на векторните данни.
+
+
+Източник: Национален статистически институт (НСИ)
+Условия за ползване: Свободен достъп и ползване, при условие че се посочва източникът на информацията – НСИ.  
+
+Повече информация:
+1) https://www.nsi.bg/nrnm/pages/za-nrnm
+2) https://nsi.bg/pages/licenz-za-izpolzvaneto-na-statisticheskata-informaciya-proizvejdana-i-razprostranyavana-ot-nacionalniya-statisticheski-institut-485 
+
+Statistical territorial units: Populated places (Settlements,'Naseleni mesta')
+---------------------------------------------------------------------------
+Content: Point locations of populated places with official name and national identifier (EKATTE).
+The version of the vector data is v2025.1. This file is valid until the next change/correction of the data.
+The last change in the classification of populated places as of [19/12/2025] - number of units 5256.
+
+Territorial Coverage: Republic of Bulgaria
+File Format: GeoPackage (.GPKG)
+Resource Name: SU_BG_NSI_NM_2025_1
+Feature Type: Points
+Encoding: UTF-8
+Coordinate Reference System: EPSG: 4326, WGS 84
+Measurement Unit: Degrees
+Vector data origin: National Statistical Institute of Bulgaria
+
+Attribute		Description
+---------		-----------
+Identifier		National ЕКАТТЕ code of the populated place;
+IdentifierScheme	EKATTE classification (Unified Classifier of Administrative-Territorial and Territorial Units);
+Name			Name of the unit;
+NameLatin		Name of the unit - Latin transliteration;
+Type			Type of the populated place - town, village, monastery;
+TypeCode		Code of the type: 1=town, 3=village, 7=monastery;
+MunCode			EKATTE code of the municipality Upper-level unit EKATTE code;
+MunName			Name of the municipality;
+DistrCode		EKATTE code of the district;
+DistrName		Name of the district;
+NUTS3v2024		NUTS code of the district (NUTS version 2024);
+NUTS3v2027		NUTS code of the district (NUTS version 2027);
+RederencePeriodBegin	Reference period - valid from;
+ReferencePeriodEnd	Reference period - valid to;
+xcoord			Longitude, decimal notation;
+ycoord			Latitude, decimal notation;
+VersionId		Version of the vector data.
+
+
+Source: National Statistical Institute of Bulgaria (NSI)
+Terms of use: Free access and use, on condition that the source of the information is cited – NSI.
+For more information:
+1) https://www.nsi.bg/nrnm/pages/za-nrnm
+2) https://nsi.bg/pages/licenz-za-izpolzvaneto-na-statisticheskata-informaciya-proizvejdana-i-razprostranyavana-ot-nacionalniya-statisticheski-institut-485 

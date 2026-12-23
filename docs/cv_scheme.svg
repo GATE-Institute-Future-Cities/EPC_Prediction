@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 500" width="1020" height="500" font-family="Helvetica, Arial, sans-serif" role="img">
+<title>Hyperparameter search and cross-validation of one run</title>
+<rect width="1020" height="500" fill="#ffffff"/>
+<rect x="10" y="10" width="1000" height="440" fill="none" stroke="#000000" stroke-width="2" rx="7" stroke-dasharray="2 4"/>
+<text x="24" y="33" font-size="13" fill="#444444" font-weight="bold" xml:space="preserve">↻ Repeat for each target (delivered, primary energy) × feature set (Deployable, EPC-based) × model (RF, XGBoost, MLP)</text>
+<rect x="22" y="50" width="976" height="388" fill="none" stroke="#000000" stroke-width="1" rx="7" stroke-dasharray="6 4"/>
+<text x="36" y="73" font-size="13" fill="#444444" font-weight="bold" xml:space="preserve">↻ Repeat for seed <tspan font-style="italic">s</tspan> = 42, 43, 44, 45, 46</text>
+<rect x="36" y="90" width="310" height="334" fill="#FFFFFF" stroke="#000000" stroke-width="2" rx="7"/>
+<text x="48" y="114" font-size="14" fill="#000000" font-weight="bold" xml:space="preserve">1. Choose the hyperparameters</text>
+<rect x="46" y="130" width="290" height="190" fill="none" stroke="#777777" stroke-width="1" rx="7"/>
+<text x="56" y="150" font-size="12" fill="#444444" font-weight="bold" xml:space="preserve">↻ 20 settings (MLP: 15), drawn with <tspan font-style="italic">s</tspan></text>
+<rect x="56" y="164" width="260" height="112" fill="none" stroke="#777777" stroke-width="1" rx="7"/>
+<text x="66" y="184" font-size="12" fill="#444444" font-weight="bold" xml:space="preserve">↻ 3 folds</text>
+<rect x="68" y="198" width="28" height="18" fill="#FFA54C" stroke="none" stroke-width="1"/>
+<rect x="98" y="198" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="128" y="198" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="68" y="218" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="98" y="218" width="28" height="18" fill="#FFA54C" stroke="none" stroke-width="1"/>
+<rect x="128" y="218" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="68" y="238" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="98" y="238" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="128" y="238" width="28" height="18" fill="#FFA54C" stroke="none" stroke-width="1"/>
+<text x="170" y="222" font-size="12" fill="#000000" xml:space="preserve">train on 2 folds,</text>
+<text x="170" y="237" font-size="12" fill="#000000" xml:space="preserve">validate on the 3rd</text>
+<text x="58" y="300" font-size="12" fill="#000000" xml:space="preserve">→ mean R<tspan font-size="70%" baseline-shift="super">2</tspan> of the setting</text>
+<text x="48" y="344" font-size="12" fill="#000000" xml:space="preserve">→ keep the best setting</text>
+<rect x="376" y="90" width="330" height="334" fill="#FFFFFF" stroke="#000000" stroke-width="2" rx="7"/>
+<text x="388" y="114" font-size="14" fill="#000000" font-weight="bold" xml:space="preserve">2. Predict every building</text>
+<text x="390" y="142" font-size="12" fill="#000000" xml:space="preserve">5 folds, drawn with <tspan font-style="italic">s</tspan></text>
+<rect x="386" y="156" width="310" height="152" fill="none" stroke="#777777" stroke-width="1" rx="7"/>
+<text x="396" y="176" font-size="12" fill="#444444" font-weight="bold" xml:space="preserve">↻ <tspan font-style="italic">k</tspan> = 1, …, 5</text>
+<rect x="398" y="190" width="28" height="18" fill="#FFA54C" stroke="none" stroke-width="1"/>
+<rect x="428" y="190" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="458" y="190" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="488" y="190" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="518" y="190" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="398" y="210" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="428" y="210" width="28" height="18" fill="#FFA54C" stroke="none" stroke-width="1"/>
+<rect x="458" y="210" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="488" y="210" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="518" y="210" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="398" y="230" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="428" y="230" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="458" y="230" width="28" height="18" fill="#FFA54C" stroke="none" stroke-width="1"/>
+<rect x="488" y="230" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="518" y="230" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="398" y="250" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="428" y="250" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="458" y="250" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="488" y="250" width="28" height="18" fill="#FFA54C" stroke="none" stroke-width="1"/>
+<rect x="518" y="250" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="398" y="270" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="428" y="270" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="458" y="270" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="488" y="270" width="28" height="18" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<rect x="518" y="270" width="28" height="18" fill="#FFA54C" stroke="none" stroke-width="1"/>
+<text x="556" y="220" font-size="12" fill="#000000" xml:space="preserve">train on 4 folds</text>
+<text x="556" y="235" font-size="12" fill="#000000" xml:space="preserve">(best setting),</text>
+<text x="556" y="250" font-size="12" fill="#000000" xml:space="preserve">predict fold <tspan font-style="italic">k</tspan></text>
+<text x="388" y="332" font-size="12" fill="#000000" xml:space="preserve">→ each building predicted once,</text>
+<text x="388" y="347" font-size="12" fill="#000000" xml:space="preserve">    by a model that never saw it</text>
+<rect x="736" y="90" width="250" height="334" fill="#FFFFFF" stroke="#000000" stroke-width="2" rx="7"/>
+<text x="748" y="114" font-size="14" fill="#000000" font-weight="bold" xml:space="preserve">3. Measure the accuracy</text>
+<text x="750" y="144" font-size="12" fill="#000000" xml:space="preserve">R<tspan font-size="70%" baseline-shift="super">2</tspan>, RMSE, MAE, MAPE, MdAPE</text>
+<text x="750" y="159" font-size="12" fill="#000000" xml:space="preserve">of the same predictions, for:</text>
+<text x="750" y="174" font-size="12" fill="#000000" xml:space="preserve"></text>
+<text x="750" y="189" font-size="12" fill="#000000" xml:space="preserve">• all buildings</text>
+<text x="750" y="204" font-size="12" fill="#000000" xml:space="preserve">• each building type</text>
+<text x="750" y="219" font-size="12" fill="#000000" xml:space="preserve">• each certificate type</text>
+<text x="750" y="234" font-size="12" fill="#000000" xml:space="preserve">• each climate zone</text>
+<text x="750" y="249" font-size="12" fill="#000000" xml:space="preserve">• each municipality</text>
+<text x="750" y="264" font-size="12" fill="#000000" xml:space="preserve">• each settlement type</text>
+<rect x="770" y="472" width="26" height="16" fill="#C3C3FA" stroke="none" stroke-width="1"/>
+<text x="802" y="483" font-size="12" fill="#000000" xml:space="preserve">train</text>
+<rect x="870" y="472" width="26" height="16" fill="#FFA54C" stroke="none" stroke-width="1"/>
+<text x="902" y="483" font-size="12" fill="#000000" xml:space="preserve">validate / predict</text>
+<path d="M346 257H368" stroke="#000" stroke-width="1.5"/><path d="M375 257l-9 -5v10z"/>
+<path d="M706 257H728" stroke="#000" stroke-width="1.5"/><path d="M735 257l-9 -5v10z"/>
+</svg>

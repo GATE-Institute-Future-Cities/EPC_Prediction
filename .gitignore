@@ -1,0 +1,36 @@
+# Generated outputs: regenerate with run_all.py
+Output/
+
+# Data: only the climate zones and the settlements are included. The SEDA export contains
+# addresses and cadastral identifiers and is downloaded by the user (see README.md).
+Data/*
+!Data/bg_climate_zones_7801.gpkg
+!Data/SU_BG_NSI_NM_2025_1.gpkg
+!Data/SU_BG_NSI_NM_2025_Description.txt
+*.xlsx
+*.xls
+*.csv
+
+# Figures: regenerate with pipeline/06_figures.py
+*.png
+*.pdf
+*.drawio
+
+# Local files
+Archive/
+Writing/
+internal/
+CLAUDE.md
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.ipynb_checkpoints/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.bak

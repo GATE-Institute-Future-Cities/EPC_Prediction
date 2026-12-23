@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epc"
+version = "1.0.0"
+description = "Bulgarian EPC register: cleaning, climate, energy prediction and evaluation"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+# Versions used for the paper results are pinned in requirements.txt.
+dependencies = [
+    "pandas",
+    "numpy",
+    "openpyxl",
+    "scipy",
+    "scikit-learn",
+    "xgboost",
+    "matplotlib",
+    "geopandas",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Towards Next-Generation Energy Performance Certificates: code"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/GATE-Institute-Future-Cities/EPC_Prediction"
+authors: &authors
+  - family-names: "M'Saada"
+    given-names: "Sinda"
+    orcid: "https://orcid.org/0009-0006-1066-8364"
+  - family-names: "Aghazadeh Ardebili"
+    given-names: "Ali"
+    orcid: "https://orcid.org/0000-0002-3557-9986"
+  - family-names: "Shirinyan"
+    given-names: "Evgeny"
+    orcid: "https://orcid.org/0009-0004-1847-7728"
+  - family-names: "Petrova-Antonova"
+    given-names: "Dessislava"
+    orcid: "https://orcid.org/0000-0002-9920-8877"
+preferred-citation:
+  type: unpublished
+  title: "Towards Next-Generation Energy Performance Certificates: Assessing the Predictive Capacity and Data Requirements of EPC Registers"
+  year: 2026
+  notes: "Submitted for publication"
+  authors: *authors

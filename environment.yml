@@ -1,0 +1,13 @@
+# Conda environment for this repository.
+# Create it with:   conda env create -f environment.yml
+# Activate it with: conda activate epc-bg
+# Then install the code of this repository: pip install -e .
+# Package versions are listed once, in requirements.txt.
+name: epc-bg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - -r requirements.txt
